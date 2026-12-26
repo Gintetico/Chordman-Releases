@@ -1,0 +1,10 @@
+Chordman — Freeware (LicenseRef-Freeware)
+Copyright 2026 Gintetico. All rights reserved.
+
+The Chordman binary package is free to download and use. Gintetico permits
+OpenMPC to host and redistribute the unmodified plugin files and to repackage
+them for installation through its free catalog and Plugin Manager.
+The source code is not included or licensed under these terms.
+Third-party components remain subject to their own notices in the Content folder.
+
+The plugin is provided as is, without warranty.
